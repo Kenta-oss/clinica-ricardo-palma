@@ -1,0 +1,83 @@
+.pagina-crp {
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.apartado-reserva-figma {
+  max-width: 1120px;
+  margin: 16px auto 55px;
+  padding: 0 24px;
+}
+
+.cabecera-reserva-azul {
+  background-color: #0b3b60;
+  color: #ffffff;
+  border-radius: 8px 8px 0 0;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.cabecera-reserva-azul h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.cabecera-reserva-azul p {
+  margin: 0;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.badge-clinica-azul {
+  background-color: #ffffff;
+  color: #0b3b60;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cuerpo-reserva-caja {
+  background-color: #f4f6f9;
+  border: 1px solid #dbe2ea;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  padding: 18px;
+}
+
+.layout-reserva-lado {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  gap: 18px;
+  margin-top: 16px;
+  align-items: start;
+}
+
+.lista-doctores-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.columna-tu-cita {
+  position: sticky;
+  top: 16px;
+}
+
+@media (max-width: 840px) {
+  .cabecera-reserva-azul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .layout-reserva-lado {
+    grid-template-columns: 1fr;
+  }
+  .columna-tu-cita {
+    position: static;
+  }
+}
