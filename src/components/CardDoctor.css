@@ -1,0 +1,85 @@
+.card-doc {
+  background-color: #ffffff;
+  border: 1px solid #d5e0ea;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 43, 84, 0.04);
+}
+
+.card-doc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tag-esp {
+  display: inline-block;
+  background-color: #e3f1fc;
+  color: #0066b3;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 9px;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+.nombre-doc {
+  margin: 0 0 3px;
+  font-size: 17px;
+  color: #002b54;
+}
+
+.info-doc {
+  margin: 0;
+  font-size: 13px;
+  color: #5c6f82;
+}
+
+.estado-seguro {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.estado-seguro.ok {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.estado-seguro.presencial {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.label-horas {
+  display: block;
+  font-size: 12px;
+  color: #5c6f82;
+  margin-bottom: 7px;
+}
+
+.botones-horas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-hora {
+  padding: 6px 11px;
+  border-radius: 6px;
+  border: 1px solid #c5d3e0;
+  background-color: #fff;
+  color: #002b54;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-hora.elegida {
+  background-color: #e3f1fc;
+  border: 2px solid #6fa6d1;
+  font-weight: bold;
+}

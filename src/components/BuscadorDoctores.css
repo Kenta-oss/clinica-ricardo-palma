@@ -1,0 +1,58 @@
+.caja-filtros {
+  background-color: #ffffff;
+  border: 1px solid #d5e0ea;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 3px 10px rgba(0, 43, 84, 0.05);
+}
+
+.fila-busqueda {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.input-buscar {
+  flex: 1;
+  padding: 9px 12px;
+  border: 1px solid #c5d3e0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.select-sede {
+  padding: 9px 12px;
+  border: 1px solid #c5d3e0;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+.lista-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip-esp {
+  padding: 6px 13px;
+  border-radius: 16px;
+  border: 1px solid #c5d3e0;
+  background-color: #fff;
+  color: #002b54;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.chip-esp.activo {
+  background-color: #0066b3;
+  color: #fff;
+  border-color: #0066b3;
+  font-weight: bold;
+}
+
+@media (max-width: 650px) {
+  .fila-busqueda {
+    flex-direction: column;
+  }
+}
